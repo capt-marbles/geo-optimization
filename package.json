@@ -1,0 +1,27 @@
+{
+  "name": "geo-optimization",
+  "version": "1.1.0",
+  "description": "Generative Engine Optimization (GEO) for AI search visibility. Optimize content to appear in ChatGPT, Perplexity, Claude, and Google AI Overviews.",
+  "keywords": [
+    "geo",
+    "seo",
+    "llm",
+    "ai-search",
+    "perplexity",
+    "chatgpt",
+    "content",
+    "optimization",
+    "citations"
+  ],
+  "author": "Andrew Walker / Gameye Sales Team",
+  "license": "MIT",
+  "clawdhub": {
+    "skill": {
+      "name": "geo-optimization",
+      "version": "1.1.0",
+      "description": "Generative Engine Optimization (GEO) for AI search visibility",
+      "category": "marketing",
+      "tags": ["geo", "seo", "llm", "ai-search", "content", "optimization"]
+    }
+  }
+}
