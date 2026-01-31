@@ -24,7 +24,7 @@ GEO is the practice of optimizing content for AI-powered search engines and lang
 clawdhub install geo-optimization
 
 # Via GitHub
-git clone https://github.com/capt-marbles/geo-optimization ~/.clawdbot/skills/geo-optimization
+git clone https://github.com/capt-marbles/geo-optimization ~/.openclaw/skills/geo-optimization
 ```
 
 ### 2. Run a GEO Audit
