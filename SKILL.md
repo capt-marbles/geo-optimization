@@ -2,7 +2,7 @@
 name: geo-optimization
 description: "Generative Engine Optimization (GEO) for AI search visibility. Optimize content to appear in ChatGPT, Perplexity, Claude, and Google AI Overviews. Use when optimizing websites, pages, or content for LLM discoverability and citation."
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   tags: ["geo", "seo", "llm", "ai-search", "perplexity", "chatgpt", "content"]
 ---
 
